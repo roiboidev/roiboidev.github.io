@@ -1,14 +1,9 @@
 # About Me
-Hi! I am **Roy Lee**, a third year computer science student at the University of Washington. This page details a little bit about me.
-## Background
-I am half Taiwanese, half Polish, and was born in America, which means I have 3 citizenships. In _theory_, that means I can speak three languages, but in practice I only know English and a little Mandarin and Polish. \
-I live in Issaquah which means I tell people I'm from Seattle.
-
-This is my cat named Kenji. \
+Hi! I am **Roi**, a game developer. This is my cat named Kenji. \
 ![Kenji](kenji.png)
 
 ## Programming
-Besides working on programming assignments for classes, much of my programming experience is related to game development. My biggest project is a top down fighting game called [Swordfight!!](https://studio-19.itch.io/swordfight-pc) \
+Much of my programming experience is related to game development. My biggest project is a top down fighting game called [Swordfight!!](https://studio-19.itch.io/swordfight-pc) \
 I've been working on games for over seven years and have submitted to every GMTK Game Jam since 2021. At this point it's like an annual event for me.
 
 **GMTK Game Jam Submission Scores:**
